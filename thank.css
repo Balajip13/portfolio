@@ -1,0 +1,75 @@
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background: #e9edf5;
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.thank-wrapper {
+  width: 100%;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.thank-card {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 8px 30px rgba(47, 87, 239, 0.12);
+  padding: 50px 40px;
+  max-width: 480px;
+  width: 100%;
+  text-align: center;
+}
+.check-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background: #2f57ef;
+  color: white;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 24px;
+}
+h1 {
+  font-size: 2rem;
+  color: #2f57ef;
+  margin-bottom: 12px;
+}
+p {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 32px;
+}
+.back-btn {
+  display: inline-block;
+  padding: 12px 28px;
+  background: #1e3db5;
+  color: white;
+  font-weight: 600;
+  font-size: 0.9375rem;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+.back-btn:hover,
+.back-btn:focus-visible {
+  background: #163291;
+  transform: translateY(-2px);
+  outline: 2px solid #2f57ef;
+  outline-offset: 3px;
+}
